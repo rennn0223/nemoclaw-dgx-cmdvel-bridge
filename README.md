@@ -220,16 +220,16 @@ openshell sandbox upload my-assistant cmd-vel-jetson-car \
   /sandbox/.openclaw/skills/cmd-vel-jetson-car
 ```
 
-The skill is optimized for short iPhone voice input:
+The skill is optimized for short Traditional Chinese iPhone voice input (English meaning in comments):
 
 ```text
-前進
-前進兩秒
-慢慢前進
-左轉一秒
-右轉五秒
-後退
-停車
+前進        # move forward
+前進兩秒    # move forward for 2 seconds
+慢慢前進    # move forward slowly
+左轉一秒    # turn left for 1 second
+右轉五秒    # turn right for 5 seconds
+後退        # move backward
+停車        # stop
 ```
 
 ## Test Commands
